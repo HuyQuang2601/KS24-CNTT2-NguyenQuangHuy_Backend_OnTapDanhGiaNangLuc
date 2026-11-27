@@ -28,5 +28,5 @@ Ghi chú (nếu có):
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 |---|---|---|---|
 | 1 | Hoàn thiện 4.1 theo đề và khung Spring Boot. | AI gợi ý 3 câu SQL và cấu trúc controller–service–repository với DTO; truy vấn fetch join để lấy phim/phòng trong transaction. | Giữ sau khi đối chiếu từng cột, điều kiện lọc/sắp xếp và cấu trúc API với đề; cần tự chạy thử trước khi nộp. |
-| 2 |  |  |  |
+| 2 | Hoàn thiện 4.2: bảng reviews, truy vấn thống kê và API khách hàng. | AI gợi ý ràng buộc SQL, JOIN/GROUP BY và các lớp request/response, service, controller cùng ánh xạ lỗi/validation. | Giữ sau khi đối chiếu tên cột, điều kiện nghiệp vụ, phân trang và mã lỗi với đề; cần chạy thử build và API khi môi trường Maven sẵn sàng. |
 | 3 |  |  |  |
